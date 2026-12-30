@@ -8,7 +8,7 @@ engineer.
 
 ai // full-stack // developer tools
 
-[website](https://rakesh.codes) |
+[website](https://rakeshisanengineer.tech) |
 [linkedin](https://www.linkedin.com/in/rakesh-jha-0269892b8/) |
 [x](https://x.com/immortalcoder_) |
 [turbochat](https://turbochat.live)
